@@ -13,7 +13,7 @@
    
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
-<img align='left' src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExem54dWU5MHZmMnFxZG85NTlvMjZ3a3B0a2p6d29zd3kyZWQwdnExdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l3mZpcNC69UuXjoME/giphy.gif" width="230">
+<img align='left' src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y2EyMjNwb3VtaDg2a3VtZ3prenByNzJ1bzJ2MGJpdWZrZHF5dzQybCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fARC3iJZrP70VMefaN/giphy.gif" width="230">
 
 <div align="center">
 <h3 >  Software Engineer 🐾  DevOps_Engineer  🐾 Blockchain & Web3 Developer  🐾 Rust_Programmer</h3>
