@@ -9,7 +9,7 @@
 </a>
 <div align="center">
       
-⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚  
+⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚
    
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
@@ -27,7 +27,7 @@
 
 
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
-<img align='right' src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmUzdjVqaWRtNmNqcnU1Ym55dGw5d2phdTVic2xvOTR1eGkzeGhrYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rhZr8u3cvxe0ksf1ej/giphy.gif" width="250">
+<img align='right' src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y2EyMjNwb3VtaDg2a3VtZ3prenByNzJ1bzJ2MGJpdWZrZHF5dzQybCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oEdv9IGf7BXTXmJkk/giphy.gif" width="250">
 <div align="center">
   
  ### 🦋𝕄𝕀ℕ𝔼 ℙℍ𝕀𝕃𝕆𝕊𝕆ℙℍ𝕐 :
@@ -138,6 +138,7 @@
 ### 🦋𝕁𝕆𝕂𝔼 :
 > If the code doesn't run, `console.log` it until it confesses 
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
+
 
 ###  🦋𝕃𝔼𝕋𝕊 ℂ𝕆ℕℕ𝔼ℂ𝕋 :
 <p align="center">
