@@ -113,7 +113,7 @@
 <img src="https://github.com/fnky/fnky/raw/fnky/img/fan-1.gif" alt="Fan" align="center">
 </div>
 
-[![Spotify](https://novatorem.bgstatic.vercel.app/api/spotify)](https://open.spotify.com/track/1tkHHqMZaVoNtQvC32Om8X)
+[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31yevpuqsmwyagwp4hrwgnqtpdta&cover_image=true&theme=novatorem&bar_color=53b14f)](https://open.spotify.com/)
 
 
 
