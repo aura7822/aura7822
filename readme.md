@@ -113,8 +113,8 @@
 <img src="https://github.com/fnky/fnky/raw/fnky/img/fan-1.gif" alt="Fan" align="center">
 </div>
 
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31o4xhjbv5h2hziha6livorkyexe&cover_image=true&theme=natemoo-re&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=c64600&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 [![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31yevpuqsmwyagwp4hrwgnqtpdta&cover_image=true&theme=novatorem&bar_color=53b14f)](https://open.spotify.com/)
-
 
 
 
