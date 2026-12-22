@@ -27,7 +27,7 @@
 
 
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
-<img align='right' src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y2EyMjNwb3VtaDg2a3VtZ3prenByNzJ1bzJ2MGJpdWZrZHF5dzQybCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oEdv9IGf7BXTXmJkk/giphy.gif" width="250">
+
 <div align="center">
   
  ### 🦋𝕄𝕀ℕ𝔼 ℙℍ𝕀𝕃𝕆𝕊𝕆ℙℍ𝕐 :
