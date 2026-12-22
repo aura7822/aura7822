@@ -15,7 +15,7 @@
 <div align="center">
 ⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚
 </a><table><tr><td>
-<img align='left' src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Yjc2a3phZm8zYjhxcDIxZmdpdW5naGdpMmZ4NjBzcnBpbnhrYm11YiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/l378cbyIM0Hcf1zlS/giphy.gif" width="230">
+<img align='left' src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YTlvemNwZmtqYzRiazF0aGppMGxhMGJ5dnNrMzA4emd1djV3ZzlsMyZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif" width="230">
 <div align="center">
 <h3 >  Software Engineer 🐾  DevOps_Engineer  🐾 Blockchain & Web3 Developer  🐾 Rust_Programmer</h3>
 
