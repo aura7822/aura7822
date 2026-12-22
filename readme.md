@@ -10,11 +10,11 @@
 </div>
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=50&pause=15&color=ff007f&center=true&width=1200&height=90&lines=GRANTING%20%20PRIVILEDGES%20.%20.%20.;HELLO%20%20WORLD;IM%20AURA%20.%20.%20.%20.;WELCOME%20TO%20MY-SANDBOX" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&size=50&pause=15&color=bf4000&center=true&width=1200&height=90&lines=GRANTING%20%20PRIVILEDGES%20.%20.%20.;HELLO%20%20WORLD;IM%20AURA%20.%20.%20.%20.;WELCOME%20TO%20MY-SANDBOX" alt="Typing SVG" />
 </a>
 <div align="center">
 ⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚⬚
-<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
+</a><table><tr><td>
 <img align='left' src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Yjc2a3phZm8zYjhxcDIxZmdpdW5naGdpMmZ4NjBzcnBpbnhrYm11YiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/l378cbyIM0Hcf1zlS/giphy.gif" width="230">
 <div align="center">
 <h3 >  Software Engineer 🐾  DevOps_Engineer  🐾 Blockchain & Web3 Developer  🐾 Rust_Programmer</h3>
@@ -26,10 +26,12 @@
 ![Rust](https://img.shields.io/badge/Rust-Programmer-ff007f?logo=Software&logoColor=white)
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 <div align="center">
+</table></tr></td>
+  <table><tr><td>
   
  ### 🦋𝕄𝕀ℕ𝔼 ℙℍ𝕀𝕃𝕆𝕊𝕆ℙℍ𝕐 :
 
- <div align="center">
+ <div align="left">
    
 ❖  Notorious disciplined programmer
 
@@ -41,7 +43,7 @@
 
 ❖  Arch user  ■  scripting with kernel fluency
 
-</div>
+</div></table></tr></td>
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 <div align= "center">
   
@@ -82,6 +84,7 @@
 </p>
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 <div align = "center">
+<table><tr><td>  
   
 ### 🎼⅊laylists_of_the_day🎼
 <img src="https://github.com/fnky/fnky/raw/fnky/img/fan-1.gif" alt="" align="center">
@@ -89,13 +92,14 @@
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31o4xhjbv5h2hziha6livorkyexe&cover_image=true&theme=natemoo-re&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=c64600&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 [![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31yevpuqsmwyagwp4hrwgnqtpdta&cover_image=true&theme=novatorem&bar_color=53b14f)](https://open.spotify.com/)
-
+</table></tr></td>  
 ◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪◪
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
+
 ![Aura's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=aura7822&theme=matrix&bg_color=000000&color=00ff00&line=ffff00&point=00ff00&hide_border=true)
 
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Allura&size=44&duration=4000&pause=70&color=ff007f&center=true&vCenter=true&width=500&lines=I+code;I+build;I+break;I+exploit;I+repair)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Allura&size=44&duration=4000&pause=70&color=bf4000&center=true&vCenter=true&width=500&lines=I+code;I+build;I+break;I+exploit;I+repair)
 
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a><table><tr><td>
 ### 🦋ℚ𝕌𝕆𝕋𝔼 :
